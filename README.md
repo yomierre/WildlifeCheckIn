@@ -79,11 +79,14 @@ The emulator uses a simulated location. You can change it under **Extended contr
 
 ## 4. Run on an Android phone
 
-1. In Android Studio, choose **Build > Generate App Bundles or APKs > Generate APKs**.
-2. Copy `app/build/outputs/apk/debug/app-debug.apk` to the phone.
-3. Open it and allow installation from unknown sources.
-4. If the server uses Tailscale, install Tailscale on the phone and connect to the same network (or accept the shared-device invite).
-5. Turn on Location, open the app and log in.
+1. Open the Tailscale invite link on the phone, sign in and accept it:
+(https://login.tailscale.com/admin/invite/rk68PAhVoH6XhNmbdEF321)
+2. Install **Tailscale** from the Play Store, sign in with the same account and turn it on.
+3. [Download the APK](https://github.com/yomierre/WildlifeCheckIn/releases/latest) (`app-debug.apk`, under **Assets**).
+4. Open the file and allow installation from unknown sources.
+5. Turn on Location, open the app and log in with the test account provided.
+
+The server must be switched on for the app to work.
 
 ## Troubleshooting
 
