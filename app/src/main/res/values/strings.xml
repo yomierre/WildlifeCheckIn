@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">WildlifeCheckIn</string>
+    <string name="title_checkin">Wildlife &amp; Environment Check-In</string>
+    <string name="hint_researcher">Researcher Name or ID</string>
+    <string name="hint_notes">Species / Habitat Notes</string>
+    <string name="gps_waiting">GPS: Waiting for location…</string>
+    <string name="btn_refresh_gps">Refresh GPS</string>
+    <string name="btn_submit_checkin">Submit Check-In</string>
+</resources>

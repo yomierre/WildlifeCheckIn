@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uum_blue_dark">#1A3F8E</color>
+    <color name="uum_blue_mid">#2552B0</color>
+    <color name="uum_yellow">#FFD400</color>
+    <color name="uum_yellow_dark">#E5BE00</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_dark">#111827</color>
+    <color name="text_muted">#4B5563</color>
+    <color name="field_bg">#F3F4F6</color>
+</resources>
