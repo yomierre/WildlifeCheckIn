@@ -83,7 +83,7 @@ The emulator uses the laptop's connection, so Tailscale is not needed inside it.
 1. If you haven't accepted the Tailscale invite, open the link below, sign in and accept it:
    (https://login.tailscale.com/admin/invite/rk68PAhVoH6XhNmbdEF321)
 2. Install **Tailscale** from the Play Store, sign in with the same account and turn it on.
-3. [Download the APK](https://github.com/yomierre/WildlifeCheckIn/releases/latest) (`app-debug.apk`, under **Assets**).
+3. [Download the APK](https://github.com/yomierre/WildlifeCheckIn/releases/latest).
 4. Open the file and allow installation from unknown sources.
 5. Turn on Location, open the app and log in with the test account provided.
 
