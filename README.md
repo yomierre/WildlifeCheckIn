@@ -68,19 +68,20 @@ Replace `100.113.152.62` with that IP in:
 
 ## 3. Run on a laptop (Android emulator)
 
-1. Install Android Studio.
-2. If the server uses Tailscale, install Tailscale on the laptop and connect.
-3. Open the project folder and wait for Gradle sync to finish.
-4. Create a device in **Device Manager**.
-5. Click **Run**.
-6. Log in with your account, then allow location access.
+1. Install **Tailscale** on the laptop from [tailscale.com/download](https://tailscale.com/download) and sign in.
+2. Open the Tailscale invite link, sign in with the same account and accept it:
+   (https://login.tailscale.com/admin/invite/rk68PAhVoH6XhNmbdEF321)
+3. Make sure Tailscale is connected.
+4. Install Android Studio, then open the project folder and wait for Gradle sync to finish.
+5. Create a device in **Device Manager** and click **Run**.
+6. Log in with the test account provided, then allow location access.
 
-The emulator uses a simulated location. You can change it under **Extended controls > Location**.
+The emulator uses the laptop's connection, so Tailscale is not needed inside it. It uses a simulated location, which you can change under **Extended controls > Location**.
 
 ## 4. Run on an Android phone
 
-1. Open the Tailscale invite link on the phone, sign in and accept it:
-(https://login.tailscale.com/admin/invite/rk68PAhVoH6XhNmbdEF321)
+1. If you haven't accepted the Tailscale invite, open the link below, sign in and accept it:
+   (https://login.tailscale.com/admin/invite/rk68PAhVoH6XhNmbdEF321)
 2. Install **Tailscale** from the Play Store, sign in with the same account and turn it on.
 3. [Download the APK](https://github.com/yomierre/WildlifeCheckIn/releases/latest) (`app-debug.apk`, under **Assets**).
 4. Open the file and allow installation from unknown sources.
