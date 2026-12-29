@@ -30,7 +30,7 @@ The emulator uses the laptop's Tailscale connection and a simulated location.
 
 ## 3. Log in and test
 
-1. Log in with the test account we sent you.
+1. Log in with the test account: username `aina`, password `newpass123`.
 2. Allow location access.
 3. Choose an observation type, enter notes and tap **Submit Check-In**.
 4. The new entry appears in **Submissions Feed**, read from our database.
